@@ -1,0 +1,12 @@
+pandas
+timm
+tqdm
+torch 
+torchvision 
+torchaudio --index-url https://download.pytorch.org/whl/cu121
+seaborn
+scikit-learn
+matplotlib
+numpy
+thop
+Pillow
